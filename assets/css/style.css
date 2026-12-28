@@ -708,3 +708,16 @@ a.pcard:hover .pcard-img.cover img { transform: none; }
 
 /* ---------- Footer: two email addresses ---------- */
 .footer-emails { display: flex; flex-wrap: wrap; gap: 0.4rem 2.25rem; }
+
+/* ---------- About: portrait + lists, balanced ---------- */
+
+.about-split { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); align-items: center; }
+.about-split .portrait { width: 100%; max-width: 23rem; }
+@media (min-width: 961px) {
+  .about-split { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .about-split .portrait { max-width: 32rem; }
+}
+@media (max-width: 760px) {
+  .about-split { grid-template-columns: 1fr; align-items: start; }
+  .about-split .portrait { max-width: 26rem; }
+}
